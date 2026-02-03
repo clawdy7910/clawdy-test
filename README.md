@@ -1,2 +1,7 @@
 # Clawdy Test Project
-## Erster autonomer Deploy
+
+Autonom erstellt und deployed von Clawdy.
+
+- Server: Hetzner Frankfurt
+- GitHub: clawdy7910
+
