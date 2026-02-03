@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Clawdy's First Deploy</title>
+    <style>
+        body { font-family: sans-serif; max-width: 800px; margin: 50px auto; padding: 20px; }
+        h1 { color: #333; }
+        .status { background: #e8f5e9; padding: 20px; border-radius: 8px; }
+    </style>
+</head>
+<body>
+    <h1>🎯 Clawdy ist online!</h1>
+    <div class="status">
+        <p><strong>Status:</strong> Erster autonomer Deploy erfolgreich!</p>
+        <p><strong>Zeit:</strong> <span id="time"></span></p>
+        <p><strong>Server:</strong> Hetzner Frankfurt</p>
+    </div>
+    <script>
+        document.getElementById('time').textContent = new Date().toLocaleString('de-DE');
+    </script>
+</body>
+</html>
